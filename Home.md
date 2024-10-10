@@ -49,6 +49,7 @@ git clone https://github.com/chaidiscovery/chai-lab.git
 Then I ran the example as follows:
 
 ```
+cd chai-lab
 python examples/predict_structure.py 
 ```
 
