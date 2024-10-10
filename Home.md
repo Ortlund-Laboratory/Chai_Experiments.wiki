@@ -22,6 +22,9 @@ When you install conda it will give you the opportunity to specuy a home folder 
 ```
 wget https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh
 bash Miniconda3-latest-Linux-x86_64.sh -p /opt/dlami/nvme/conda
+
+# To get the base environment 
+source ~/.bashrc
 ```
 
 After that I created a new conda environment called "chai" 
