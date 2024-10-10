@@ -15,7 +15,9 @@ So I then moved over to a g5.2xlarge which has an A10. I think this is the most 
 
 ## Adjustments
 
-Of course when you boot the system things need to be done to keep any conda environments you create from filling up the root partition. The AMI provides another volume in the /opt/dlami/nvme folder so as long as you specify something like /opt/dlami/nvme/conda as a prefix when installed conda then you will be fine. 
+Of course when you boot the system things need to be done to keep any conda environments you create from filling up the root partition. The AMI provides another volume in the /opt/dlami/nvme folder so as long as you specify something like /opt/dlami/nvme/conda as a prefix when installed conda then you will be fine. That said, this storage is ephemeral in the sense that it will go a way if you stop the instance and later restart it. (Terminate will just remove the instance entirely).
+
+When you install conda it will give you the opportunity to specuy a home folder for conda. This could be /opt/dlami/nvme/conda since it will have more space. But again, if you want the conda install to persist through reboots then you'll need to plan accordingly.
 
 ```
 wget https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh
